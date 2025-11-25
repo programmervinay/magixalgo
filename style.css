@@ -1,0 +1,442 @@
+   /* --- GENERAL VARIABLES --- */
+        :root {
+            /* Screener Colors */
+            --bg-color: #fbfcfd;
+            --text-main: #333;
+            --text-light: #666;
+            --border-color: #eaebed;
+            --link-color: #2e6DA4;
+            
+            /* TradeWithVinay Brand Colors (Derived from images) */
+            --brand-dark: #0f172a; /* Dark Navy for Hero */
+            --brand-purple: #6b46c1; /* Purple accents */
+            --brand-purple-light: #805ad5;
+            --accent-green: #38a169;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            background: #fff;
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--brand-dark);
+            text-decoration: none;
+        }
+        
+        .logo span { color: var(--brand-purple); }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            margin-left: 20px;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .nav-links a:hover { color: var(--brand-purple); }
+
+        .btn-whatsapp {
+            background-color: #f0f2f5;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: #333;
+            border: 1px solid #ddd;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: #fff;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            color: var(--brand-dark);
+            margin-bottom: 10px;
+        }
+
+        .hero h1 span {
+            color: var(--brand-purple);
+            text-decoration: underline;
+            text-decoration-style: wavy;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+
+        .contact-btns {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .btn-contact {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+
+        .btn-mail { background: #f3f4f6; color: #333; }
+        .btn-chat { background: #e9f5e9; color: #2e7d32; }
+        .btn-contact:hover { transform: translateY(-2px); }
+
+        /* --- DARK CARD PROMO (Boost Income) --- */
+        .promo-container {
+            max-width: 1000px;
+            margin: 0 auto 60px auto;
+            padding: 0 20px;
+        }
+
+        .dark-card {
+            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
+            border-radius: 20px;
+            color: white;
+            padding: 50px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card-content { flex: 1; z-index: 2; }
+        .card-image { 
+            flex: 1; 
+            height: 300px; 
+            background-color: rgba(255,255,255,0.1); 
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.5);
+            /* Placeholder for image */
+            background-image: url('https://images.unsplash.com/photo-1579532537598-459ecdaf39cc?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .dark-card h2 { font-size: 2rem; margin-top: 0; margin-bottom: 15px; }
+        .dark-card p { color: #cbd5e1; margin-bottom: 25px; line-height: 1.7; }
+
+        .btn-start {
+            background: white;
+            color: var(--brand-dark);
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        /* --- INVESTMENT PLANS --- */
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            color: var(--brand-dark);
+            margin-bottom: 40px;
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto 80px auto;
+            padding: 0 20px;
+        }
+
+        .plan-card {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .plan-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+
+        .plan-img {
+            height: 180px;
+            background: #eee;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        /* Using gradients to simulate the images from your screenshots */
+        .img-1 { background-image: url('https://images.unsplash.com/photo-1606189934732-1c274f894bf9?w=500&auto=format&fit=crop&q=60&606189934732-1c274f894bf9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'); }
+        .img-2 { background-image: url('https://images.unsplash.com/photo-1642052502780-8ee67e3bf930?w=500&auto=format&fit=crop&q=60&ixlib=rb-1.2.1'); }
+        .img-3 { background-image: url('https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80'); }
+
+        .plan-content { padding: 25px; }
+        .plan-tag { text-transform: uppercase; font-size: 0.75rem; color: var(--text-light); letter-spacing: 1px; }
+        .plan-title { font-size: 1.4rem; margin: 5px 0 10px 0; color: var(--brand-dark); }
+        .stars { color: var(--brand-purple); font-size: 0.9rem; margin-bottom: 15px; }
+        .plan-desc { font-size: 0.95rem; color: #555; margin-bottom: 20px; min-height: 80px; }
+        
+        .investment-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+        
+        .min-inv { font-weight: 700; color: var(--text-main); }
+        .btn-invest {
+            background: var(--brand-purple);
+            color: white;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        /* --- SCREENER SECTION STYLES --- */
+        .screener-section {
+            background: #f8fafc;
+            padding: 60px 0;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .grid-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        .sector-card {
+            background: #fff;
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 5px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--link-color);
+            font-weight: 600;
+            transition: transform 0.2s, background-color 0.2s;
+            display: block;
+        }
+
+        .sector-card:hover {
+            transform: translateY(-3px);
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-color: var(--link-color);
+        }
+
+        /* --- HIDDEN SECTOR PAGES (OVERLAYS) --- */
+        .sector-page {
+            display: none; 
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            overflow-y: auto;
+            z-index: 2000; /* High z-index to cover everything */
+        }
+
+        .sector-page:target { display: block; }
+
+        .page-content {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: #fff;
+            padding: 30px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            min-height: 80vh;
+        }
+
+        /* Screener Table Styles */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .btn-back {
+            text-decoration: none;
+            background-color: #eee;
+            color: #333;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            border: 1px solid #ddd;
+        }
+        .btn-back:hover { background-color: #e0e0e0; }
+
+        table { width: 100%; border-collapse: collapse; }
+        th { text-align: left; padding: 12px; background: #f9f9f9; color: #555; font-weight: 600; border-bottom: 2px solid #eee; }
+        td { padding: 12px; border-bottom: 1px solid #eee; }
+        tr:hover { background-color: #fcfcfc; }
+        .company-name { font-weight: 500; color: #333; }
+        .btn-info { text-decoration: none; background-color: var(--link-color); color: white; padding: 5px 10px; border-radius: 3px; font-size: 0.8rem; }
+        .btn-info:hover { background-color: #204d74; }
+
+        /* Responsive Fixes */
+        @media (max-width: 768px) {
+            .dark-card { flex-direction: column; padding: 30px; }
+            .card-image { width: 100%; height: 200px; }
+            nav { flex-direction: column; gap: 10px; }
+            .nav-links { margin-bottom: 10px; }
+        }
+   .about-card {
+            background: white;
+            max-width: 700px;
+            margin: 50px auto;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            text-align: center;
+            border: 1px solid var(--border-color);
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            background-color: #f0f2f5;
+            background-image: url('https://api.dicebear.com/7.x/avataaars/svg?seed=Ansh&backgroundColor=e6e6fa'); 
+            background-size: cover;
+            border-radius: 50%;
+            margin: 0 auto 25px auto;
+            border: 5px solid var(--brand-purple);
+            box-shadow: 0 5px 15px rgba(107, 70, 193, 0.2);
+        }
+
+        .about-name {
+            font-size: 2.2rem;
+            color: var(--brand-dark);
+            margin: 0 0 10px 0;
+        }
+
+        .badges-container {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 25px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #f3f4f6;
+            color: var(--brand-dark);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid #e5e7eb;
+        }
+        
+        .badge.highlight {
+            background: #faf5ff;
+            color: var(--brand-purple);
+            border-color: #e9d8fd;
+        }
+
+        .about-bio {
+            color: #555;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        /* Credits Section Styles */
+        .credits-section {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 1px dashed var(--border-color);
+        }
+        
+        .credits-label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .mentor-card {
+            background: linear-gradient(to right, #f8f9fa, #fff);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--brand-purple);
+            padding: 15px 20px;
+            border-radius: 8px;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            text-align: left;
+        }
+
+        .mentor-img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-image: url('https://api.dicebear.com/7.x/initials/svg?seed=Vinay');
+            background-size: cover;
+            border: 2px solid #e2e8f0;
+        }
+
+        .mentor-info h4 {
+            margin: 0;
+            color: var(--brand-dark);
+            font-size: 1rem;
+        }
+
+        .mentor-info span {
+            font-size: 0.85rem;
+            color: var(--brand-purple);
+            font-weight: 600;
+        }
